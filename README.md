@@ -1,6 +1,6 @@
 # Boot.dev Go Exercises
 
-A repository to store the Golang exercises done as part of the boot.dev bootcamp. This repository contains my solutions to exercises from the course as well as the problems and the unit tests for a comprehensive context.
+A repository to store the exercises done as part of the boot.dev courses. This repository contains my solutions to exercises from the course as well as the problems and the unit tests for a comprehensive context.
 
 ## Structure
 
